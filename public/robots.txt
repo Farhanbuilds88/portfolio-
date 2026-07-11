@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://farhan-ali-portfolio.vercel.app/sitemap.xml
+Sitemap: https://portfolio-ten-lemon-61.vercel.app/sitemap.xml
